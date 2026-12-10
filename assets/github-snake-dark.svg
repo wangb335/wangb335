@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="180" viewBox="0 0 720 180" role="img" aria-label="Contribution snake placeholder dark">
+  <rect width="720" height="180" fill="#0d1117"/>
+  <g fill="#161b22">
+    <rect x="40" y="30" width="14" height="14" rx="2"/><rect x="60" y="30" width="14" height="14" rx="2"/><rect x="80" y="30" width="14" height="14" rx="2"/><rect x="100" y="30" width="14" height="14" rx="2"/><rect x="120" y="30" width="14" height="14" rx="2"/>
+    <rect x="40" y="50" width="14" height="14" rx="2"/><rect x="60" y="50" width="14" height="14" rx="2"/><rect x="80" y="50" width="14" height="14" rx="2"/><rect x="100" y="50" width="14" height="14" rx="2"/><rect x="120" y="50" width="14" height="14" rx="2"/>
+    <rect x="40" y="70" width="14" height="14" rx="2"/><rect x="60" y="70" width="14" height="14" rx="2"/><rect x="80" y="70" width="14" height="14" rx="2"/><rect x="100" y="70" width="14" height="14" rx="2"/><rect x="120" y="70" width="14" height="14" rx="2"/>
+  </g>
+  <g fill="#2ea043">
+    <rect x="140" y="30" width="14" height="14" rx="2"/><rect x="160" y="30" width="14" height="14" rx="2"/><rect x="160" y="50" width="14" height="14" rx="2"/><rect x="160" y="70" width="14" height="14" rx="2"/><rect x="180" y="70" width="14" height="14" rx="2"/><rect x="200" y="70" width="14" height="14" rx="2"/><rect x="200" y="90" width="14" height="14" rx="2"/>
+  </g>
+  <text x="250" y="75" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="16" fill="#8b949e">贡献动画生成中 / Snake generating via Actions</text>
+  <text x="250" y="102" font-family="Segoe UI, sans-serif" font-size="12" fill="#6e7681">Your contribution grid will show up here</text>
+</svg>
