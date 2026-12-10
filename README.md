@@ -8,8 +8,6 @@
 
 <img src="assets/divider.svg" alt="divider" width="100%">
 
-<b>🇨🇳 默认中文 &nbsp;·&nbsp; 🌐 点击下方展开英文</b>
-
 </div>
 
 <details>
