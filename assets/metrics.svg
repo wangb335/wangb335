@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="118" viewBox="0 0 900 118" role="img" aria-label="GitHub metrics">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="118" viewBox="0 0 900 118" role="img" aria-label="Original repository metrics">
   <defs>
     <linearGradient id="top" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#22d3ee"/>
@@ -8,14 +8,14 @@
   <rect x="1" y="1" width="898" height="116" rx="12" fill="#0d1117" stroke="#30363d"/>
   <rect x="1" y="1" width="898" height="3" rx="1.5" fill="url(#top)"/>
   <g font-family="Segoe UI, Microsoft YaHei, sans-serif" text-anchor="middle">
-    <text x="112" y="58" font-size="34" font-weight="700" fill="#67e8f9">60+</text>
-    <text x="112" y="88" font-size="13" fill="#8b949e">公开仓库 / Repos</text>
-    <text x="337" y="58" font-size="34" font-weight="700" fill="#a78bfa">9</text>
-    <text x="337" y="88" font-size="13" fill="#8b949e">原创脚本 / Original</text>
-    <text x="562" y="58" font-size="34" font-weight="700" fill="#34d399">2018</text>
-    <text x="562" y="88" font-size="13" fill="#8b949e">加入 GitHub / Joined</text>
-    <text x="787" y="58" font-size="34" font-weight="700" fill="#fbbf24">10</text>
-    <text x="787" y="88" font-size="13" fill="#8b949e">技术栈 / Stack</text>
+    <text x="112" y="58" font-size="34" font-weight="700" fill="#67e8f9">9</text>
+    <text x="112" y="88" font-size="13" fill="#8b949e">原创仓库 / Original</text>
+    <text x="337" y="58" font-size="34" font-weight="700" fill="#a78bfa">8</text>
+    <text x="337" y="88" font-size="13" fill="#8b949e">Shell 脚本 / Shell</text>
+    <text x="562" y="58" font-size="34" font-weight="700" fill="#34d399">1</text>
+    <text x="562" y="88" font-size="13" fill="#8b949e">Vim 配置 / Vim</text>
+    <text x="787" y="58" font-size="34" font-weight="700" fill="#fbbf24">2018</text>
+    <text x="787" y="88" font-size="13" fill="#8b949e">加入 GitHub / Joined</text>
   </g>
   <g fill="#30363d">
     <rect x="225" y="26" width="1" height="68"/>
