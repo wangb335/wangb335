@@ -32,6 +32,30 @@ jobs:
           path: profile/top-langs.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
+      - name: Generate LinuxMirrors pin card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=${{ github.repository_owner }}&repo=LinuxMirrors
+          path: profile/pin-linuxmirrors.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Generate sshUserSetup pin card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=${{ github.repository_owner }}&repo=sshUserSetup
+          path: profile/pin-sshusersetup.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Generate wechatDownload pin card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=${{ github.repository_owner }}&repo=wechatDownload
+          path: profile/pin-wechatdownload.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
       - name: Generate contribution snake
         uses: Platane/snk/svg-only@v3
         with:
