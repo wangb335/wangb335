@@ -103,8 +103,6 @@
 
 <img src="assets/divider.svg" alt="divider" width="100%">
 
-<h2 align="center">🇨🇳 中文版</h2>
-
 <div align="center">
 
 [![Followers](https://img.shields.io/github/followers/wangb335?style=flat-square&logo=github&label=%E5%85%B3%E6%B3%A8%E8%80%85&color=0891b2)](https://github.com/wangb335?tab=followers)
