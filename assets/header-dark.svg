@@ -1,44 +1,58 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="200" viewBox="0 0 900 200" role="img" aria-label="Archangel GitHub profile banner dark">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="200" viewBox="0 0 900 200" role="img" aria-label="Archangel profile banner dark">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0d1117"/>
-      <stop offset="0.55" stop-color="#131b2a"/>
-      <stop offset="1" stop-color="#0b1016"/>
+      <stop offset="0" stop-color="#070b14"/>
+      <stop offset="0.5" stop-color="#0d1626"/>
+      <stop offset="1" stop-color="#0a0f1a"/>
     </linearGradient>
-    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#58a6ff" stop-opacity="0"/>
-      <stop offset="0.5" stop-color="#58a6ff" stop-opacity="0.16"/>
-      <stop offset="1" stop-color="#58a6ff" stop-opacity="0"/>
+    <radialGradient id="glowA" cx="0.86" cy="0.12" r="0.62">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0.08" cy="0.9" r="0.6">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#67e8f9"/>
+      <stop offset="0.52" stop-color="#e6edf3"/>
+      <stop offset="1" stop-color="#a78bfa"/>
     </linearGradient>
-    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
-      <path d="M30 0H0V30" fill="none" stroke="#58a6ff" stroke-opacity="0.10" stroke-width="1"/>
+    <linearGradient id="scan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#22d3ee" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#22d3ee" stroke-opacity="0.07" stroke-width="1"/>
     </pattern>
-    <clipPath id="clip"><rect width="900" height="200" rx="16"/></clipPath>
+    <clipPath id="clip"><rect width="900" height="200" rx="18"/></clipPath>
   </defs>
   <g clip-path="url(#clip)">
     <rect width="900" height="200" fill="url(#bg)"/>
+    <rect width="900" height="200" fill="url(#glowA)"/>
+    <rect width="900" height="200" fill="url(#glowB)"/>
     <rect width="900" height="200" fill="url(#grid)"/>
-    <rect x="-400" y="0" width="320" height="200" fill="url(#shine)">
-      <animateTransform attributeName="transform" type="translate" from="0 0" to="1400 0" dur="7s" repeatCount="indefinite"/>
+    <rect x="-320" y="0" width="320" height="200" fill="url(#scan)">
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="1240 0" dur="9s" repeatCount="indefinite"/>
     </rect>
-    <g fill="#58a6ff" opacity="0.3">
-      <circle cx="820" cy="38" r="3"/>
-      <circle cx="846" cy="38" r="3"/>
-      <circle cx="872" cy="38" r="3"/>
+    <rect x="40" y="46" width="4" height="108" rx="2" fill="#22d3ee"/>
+    <text x="64" y="100" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="46" font-weight="700" letter-spacing="4" fill="url(#title)">ARCHANGEL</text>
+    <text x="66" y="134" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="17" fill="#67e8f9">运维开发 · DevOps · Open Source</text>
+    <text x="66" y="160" font-family="Segoe UI, sans-serif" font-size="13" fill="#8b949e">github.com/wangb335</text>
+    <g transform="translate(606 38)">
+      <rect width="254" height="124" rx="10" fill="#0a101c" stroke="#1f2b3d"/>
+      <circle cx="18" cy="18" r="4" fill="#f87171"/>
+      <circle cx="32" cy="18" r="4" fill="#fbbf24"/>
+      <circle cx="46" cy="18" r="4" fill="#34d399"/>
+      <text x="16" y="50" font-family="Consolas, Menlo, monospace" font-size="12" fill="#22d3ee">$</text>
+      <text x="30" y="50" font-family="Consolas, Menlo, monospace" font-size="12" fill="#c9d1d9">whoami</text>
+      <text x="30" y="74" font-family="Consolas, Menlo, monospace" font-size="12" fill="#a78bfa">archangel</text>
+      <text x="16" y="98" font-family="Consolas, Menlo, monospace" font-size="12" fill="#22d3ee">$</text>
+      <text x="30" y="98" font-family="Consolas, Menlo, monospace" font-size="12" fill="#c9d1d9">build --all</text>
+      <rect x="30" y="106" width="7" height="12" fill="#22d3ee">
+        <animate attributeName="opacity" values="1;0;1" dur="1.2s" repeatCount="indefinite"/>
+      </rect>
     </g>
-    <circle cx="820" cy="38" r="3" fill="#58a6ff">
-      <animate attributeName="opacity" values="1;0.2;1" dur="2.4s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="846" cy="38" r="3" fill="#58a6ff">
-      <animate attributeName="opacity" values="0.2;1;0.2" dur="2.4s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="872" cy="38" r="3" fill="#58a6ff">
-      <animate attributeName="opacity" values="0.2;0.2;1;0.2" dur="2.4s" repeatCount="indefinite"/>
-    </circle>
-    <text x="748" y="128" font-family="Consolas, Menlo, monospace" font-size="92" fill="#58a6ff" opacity="0.18">{ }</text>
-    <text x="48" y="95" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="46" font-weight="700" letter-spacing="6" fill="#e6edf3">ARCHANGEL</text>
-    <text x="50" y="134" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="17" fill="#58a6ff">运维开发 · DevOps · Open Source</text>
-    <text x="50" y="164" font-family="Segoe UI, sans-serif" font-size="13" fill="#8b949e">github.com/wangb335</text>
-    <rect x="48" y="176" width="120" height="3" rx="1.5" fill="#58a6ff" opacity="0.45"/>
   </g>
 </svg>
