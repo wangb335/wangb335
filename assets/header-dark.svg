@@ -37,7 +37,7 @@
       <animateTransform attributeName="transform" type="translate" from="0 0" to="1240 0" dur="9s" repeatCount="indefinite"/>
     </rect>
     <rect x="40" y="46" width="4" height="108" rx="2" fill="#22d3ee"/>
-    <text x="64" y="100" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="46" font-weight="700" letter-spacing="4" fill="url(#title)">ARCHANGEL</text>
+    <text x="64" y="100" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="50" font-weight="700" letter-spacing="1" fill="url(#title)">Archangel</text>
     <text x="66" y="134" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="17" fill="#67e8f9">运维开发 · DevOps · Open Source</text>
     <text x="66" y="160" font-family="Segoe UI, sans-serif" font-size="13" fill="#8b949e">github.com/wangb335</text>
     <g transform="translate(606 38)">
