@@ -45,9 +45,10 @@
 
 <div align="center">
 
-<img src="profile/pin-linuxmirrors.svg" alt="LinuxMirrors" width="31%">
-<img src="profile/pin-sshusersetup.svg" alt="sshUserSetup" width="31%">
-<img src="profile/pin-wechatdownload.svg" alt="wechatDownload" width="31%">
+<img src="profile/pin-linuxmirrors.svg" alt="LinuxMirrors" width="48%">
+<img src="profile/pin-sshusersetup.svg" alt="sshUserSetup" width="48%">
+<br>
+<img src="profile/pin-wechatdownload.svg" alt="wechatDownload" width="48%">
 
 </div>
 
@@ -164,9 +165,10 @@
 
 <div align="center">
 
-<img src="profile/pin-linuxmirrors.svg" alt="LinuxMirrors" width="31%">
-<img src="profile/pin-sshusersetup.svg" alt="sshUserSetup" width="31%">
-<img src="profile/pin-wechatdownload.svg" alt="wechatDownload" width="31%">
+<img src="profile/pin-linuxmirrors.svg" alt="LinuxMirrors" width="48%">
+<img src="profile/pin-sshusersetup.svg" alt="sshUserSetup" width="48%">
+<br>
+<img src="profile/pin-wechatdownload.svg" alt="wechatDownload" width="48%">
 
 </div>
 
